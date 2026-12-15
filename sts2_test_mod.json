@@ -1,0 +1,14 @@
+{
+    "id": "sts2_test_mod",
+    "name": "sts2_test_mod",
+    "author": "Reunited",
+    "description": "一个用于mod学习的测试mod",
+    "version": "0.1.0",
+    "min_game_version": "0.115.0",
+    "has_pck": true,  
+    "has_dll": true, 
+    "dependencies": [
+        { "id": "STS2-RitsuLib", "min_version": "0.6.23" }
+    ], 
+    "affects_gameplay": true 
+  }
